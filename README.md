@@ -102,3 +102,21 @@ Most tools assume a fast PC and a fast connection. Mine don't. They are built fo
 ---
 
 **Keywords:** agent skills, AI agent skills, Claude Code skills, offline tools, lightweight video editor, LiteCut Pro, openmuseai, Pangea, Python CLI, ffmpeg, SQLite, CSV, JSON, Markdown, Sheru Bhai
+
+
+## 🚀 New Free AI Skills
+
+Free AI agent skills for Claude, Cursor, Codex and more — also available on [Agensi.io](https://www.agensi.io):
+
+- 🧠 [Universal AI Upgrade](https://github.com/megaartaiking-cmd/universal-ai-upgrade) — make any AI model smarter
+- 🎬 [Viral Faceless Shorts Machine](https://github.com/megaartaiking-cmd/viral-faceless-shorts-machine) — faceless Shorts, Reels and TikTok
+- 🏆 [Awwwards Website Designer](https://github.com/megaartaiking-cmd/awwwards-website-designer) — cinematic website design + SEO
+- 💰 [Digital Product Builder](https://github.com/megaartaiking-cmd/digital-product-builder) — idea to launch digital products
+- 🖥️ [Clone Website Builder](https://github.com/megaartaiking-cmd/clone-website-builder) — recreate reference sites in Elementor/Tailwind/React
+- 🎯 [Landing Page That Sells](https://github.com/megaartaiking-cmd/landing-page-that-sells) — high-converting landing pages
+- 📍 [Local Business Website Machine](https://github.com/megaartaiking-cmd/local-business-website-machine) — local SEO websites that get bookings
+- 📺 [Faceless YouTube Automation](https://github.com/megaartaiking-cmd/faceless-youtube-automation) — 30-video faceless YouTube system
+- 🖼️ [Viral Thumbnail Title Machine](https://github.com/megaartaiking-cmd/viral-thumbnail-title-machine) — high-CTR titles and thumbnails
+- 🐛 [Code Debugger Incident Fixer](https://github.com/megaartaiking-cmd/code-debugger-incident-fixer) — debug code and fix incidents fast
+
+⭐ Star the repos if they help you — more free AI skills on [Agensi.io](https://www.agensi.io)
