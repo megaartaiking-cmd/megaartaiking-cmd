@@ -104,9 +104,9 @@ Most tools assume a fast PC and a fast connection. Mine don't. They are built fo
 **Keywords:** agent skills, AI agent skills, Claude Code skills, offline tools, lightweight video editor, LiteCut Pro, openmuseai, Pangea, Python CLI, ffmpeg, SQLite, CSV, JSON, Markdown, Sheru Bhai
 
 
-## 🚀 New Free AI Skills
+## 🚀 New AI Skills — free on GitHub, premium on Agensi
 
-Free AI agent skills for Claude, Cursor, Codex and more — also available on [Agensi.io](https://www.agensi.io):
+AI agent skills for Claude, Cursor, Codex and more — free versions here on GitHub, premium versions on [Agensi.io](https://www.agensi.io):
 
 - 🧠 [Universal AI Upgrade](https://github.com/megaartaiking-cmd/universal-ai-upgrade) — make any AI model smarter
 - 🎬 [Viral Faceless Shorts Machine](https://github.com/megaartaiking-cmd/viral-faceless-shorts-machine) — faceless Shorts, Reels and TikTok
@@ -119,4 +119,4 @@ Free AI agent skills for Claude, Cursor, Codex and more — also available on [A
 - 🖼️ [Viral Thumbnail Title Machine](https://github.com/megaartaiking-cmd/viral-thumbnail-title-machine) — high-CTR titles and thumbnails
 - 🐛 [Code Debugger Incident Fixer](https://github.com/megaartaiking-cmd/code-debugger-incident-fixer) — debug code and fix incidents fast
 
-⭐ Star the repos if they help you — more free AI skills on [Agensi.io](https://www.agensi.io)
+⭐ Star the repos if they help you — more AI skills on [Agensi.io](https://www.agensi.io)
